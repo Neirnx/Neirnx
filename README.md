@@ -3,7 +3,7 @@
 
 
 
-- 📫 How to reach me **ranmxc@gmail.com**
+- 📫 How to reach me **instagram:@neirnxx**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
